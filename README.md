@@ -30,6 +30,9 @@
 | [<img align="center" width="640px" src="https://github-readme-stats.vercel.app/api/wakatime?username=fachridantm&layout=compact&hide_border=true&theme=radical">](https://wakatime.com/@fachridantm)
 | ------------- |
 
+| [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=fachridantm&theme=3)](https://git-wrapped.com/profiles/fachridantm?theme=3)
+| ------------- |
+
 ---
 
 <!-- ![Fachridantm's GitHub activity graph](https://activity-graph.herokuapp.com/graph?username=fachridantm&hide_border=true&theme=redical) -->
